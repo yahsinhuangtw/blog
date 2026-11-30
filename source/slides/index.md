@@ -20,3 +20,6 @@ date: 2026-10-11
 
 ### [Extractivism: Does It Need Exports?](/slides/extractivism_deck/)
 2026-11-23 — Global Development course: Gudynas's export-based definition of extractivism, tested on a 2026 case from Peru and a 2017 cement mine in Hualien, Taiwan.
+
+### [Transparency International: Mission, Work, Structure and Funding](/slides/ti_deck/)
+2026-12-01 — NGO Management course: Transparency International's mission, important work, governance, funding, legal form and reporting, with a UK defence procurement case.
