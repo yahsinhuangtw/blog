@@ -6,7 +6,7 @@ tags:
   - Competition
   - Elder Care
 date: 2026-12-07 12:00:00
-thumbnail: buddybear-poster-1.webp
+thumbnail: wenzao-tshirts-next-to-main-poster.webp
 ---
 
 On December 4, 2026, my teammate Van Thi Nhu Thuy and I presented our project **BuddyBear** at the finals of the 2026 National Competition on Innovative Applications of Smart Computing and Quantum Information, held at Chung Yuan Christian University (CYCU) in Zhongli, Taoyuan. We competed as **Formosan Bear Initiative** in the AI track (concept track). We did not win an award, but it was a good experience. The university has since published a news report on the competition (`https://www.cycu.edu.tw/?p=44667`), and BuddyBear is mentioned in it.
